@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mom's Kitchen mark">
+  <defs>
+    <linearGradient id="red" x1="14" y1="57" x2="55" y2="3" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a90c12"/>
+      <stop offset=".5" stop-color="#dc141b"/>
+      <stop offset="1" stop-color="#ff3a40"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#171512"/>
+  <path d="M12 27h5v27h-5zM40.5 28.5h5.5v25.5h-5.5z" fill="#f7f4ee"/>
+  <path d="M12 23.5 29 43 56 4l-2 8-25 36.5z" fill="url(#red)"/>
+</svg>
