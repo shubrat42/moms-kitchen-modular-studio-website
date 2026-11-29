@@ -63,6 +63,7 @@ export function EnquiryForm() {
               placeholder="e.g. Ananya"
               required
               minLength={2}
+              maxLength={80}
             />
           </div>
           <div className="form-field">
@@ -75,6 +76,7 @@ export function EnquiryForm() {
               placeholder="+91"
               required
               minLength={7}
+              maxLength={20}
             />
           </div>
         </div>
@@ -90,6 +92,7 @@ export function EnquiryForm() {
               type="email"
               autoComplete="email"
               placeholder="you@example.com"
+              maxLength={120}
             />
           </div>
           <div className="form-field">
@@ -118,6 +121,7 @@ export function EnquiryForm() {
             rows={4}
             placeholder="Tell us about the room, the site location and what you have in mind."
             required
+            maxLength={1200}
           />
         </div>
 
